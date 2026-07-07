@@ -1,0 +1,38 @@
+/* assets/css/dark.css */
+:root[data-theme="dark"] {
+    --background: #0f172a;
+    --surface: #1e293b;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    
+    --glass-bg: rgba(30, 41, 59, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.1);
+
+    /* Priority Colors (Dark Mode Adjustments) */
+    --priority-high: rgba(239, 68, 68, 0.2);
+    --priority-high-text: #fca5a5;
+    --priority-med: rgba(245, 158, 11, 0.2);
+    --priority-med-text: #fcd34d;
+    --priority-low: rgba(16, 185, 129, 0.2);
+    --priority-low-text: #6ee7b7;
+}
+
+body[data-theme="dark"]::before {
+    background: radial-gradient(circle at 50% 50%, rgba(99, 102, 241, 0.15), transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(236, 72, 153, 0.1), transparent 40%);
+}
+
+[data-theme="dark"] .form-control {
+    background-color: #0f172a;
+    color: var(--text-main);
+    border-color: var(--border);
+}
+
+[data-theme="dark"] .form-control:focus {
+    background-color: #1e293b;
+}
+
+[data-theme="dark"] .task-checkbox {
+    background: #0f172a;
+}
