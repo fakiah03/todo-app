@@ -1,4 +1,4 @@
-CREATE DATABASE IF NOT EXISTS todo_app;
+masmed_parcelCREATE DATABASE IF NOT EXISTS todo_app;
 USE todo_app;
 
 CREATE TABLE IF NOT EXISTS users (
